@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  line-height: 1.6;
+  background: #f4f7fb;
+  color: #1e2f3e;
+}
+
+header {
+  background: linear-gradient(115deg, #0b3b5f, #1c6e9e);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  border-bottom: 4px solid #ffc857;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+header p {
+  opacity: 0.9;
+  margin-top: 0.3rem;
+}
+
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+section {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 1.6rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  color: #0f4c6b;
+  border-left: 6px solid #2c8fbb;
+  padding-left: 1rem;
+  margin-bottom: 1rem;
+}
+
+#users-status {
+  color: #6b7d8c;
+  font-style: italic;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #f5faff;
+  border: 1px solid #cde3f0;
+  border-radius: 1rem;
+  padding: 1rem 1.2rem;
+}
+
+.card h3 {
+  color: #0f4c6b;
+  margin-bottom: 0.4rem;
+}
+
+.card p {
+  color: #2a577b;
+  font-size: 0.95rem;
+  margin-bottom: 0.3rem;
+}
+
+.add-to-cart-btn {
+  margin-top: 0.6rem;
+  cursor: pointer;
+  padding: 0.4rem 0.9rem;
+  border-radius: 30px;
+  border: none;
+  background: #f39c12;
+  color: white;
+  font-weight: 600;
+}
+
+.add-to-cart-btn:hover {
+  background: #d98700;
+}
+
+#cart-list {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+
+#cart-list li {
+  padding: 0.4rem 0.8rem;
+  background: #f5faff;
+  border-radius: 30px;
+  margin-bottom: 0.4rem;
+  display: inline-block;
+  margin-right: 0.4rem;
+}
+
+#cart-total {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #0f4c6b;
+  margin-bottom: 1rem;
+}
+
+#clear-cart-btn {
+  cursor: pointer;
+  padding: 0.4rem 0.9rem;
+  border-radius: 30px;
+  border: 1px solid #c0392b;
+  background: white;
+  color: #c0392b;
+  font-weight: 600;
+}
+
+#clear-cart-btn:hover {
+  background: #fdecea;
+}
+
+footer {
+  text-align: center;
+  padding: 1.2rem;
+  color: #6b7d8c;
+  font-size: 0.9rem;
+}
